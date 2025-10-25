@@ -1,0 +1,209 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  color: #222;
+  background: #f9f9f9;
+}
+
+/* ===== Hero Section ===== */
+.hero {
+  background: url('assets/hero-bg.jpg') center/cover no-repeat;
+  height: 70vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.hero .overlay {
+  background: rgba(0,0,0,0.5);
+  text-align: center;
+  padding: 40px;
+  border-radius: 15px;
+  color: #fff;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  letter-spacing: 1px;
+}
+
+.hero p {
+  margin: 10px 0 20px;
+}
+
+.hero-btn {
+  padding: 10px 20px;
+  background: #ff6b6b;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+.hero-btn:hover {
+  background: #ff4757;
+}
+
+/* ===== Posts Grid ===== */
+.container {
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+.section-title {
+  text-align: center;
+  margin-bottom: 30px;
+  font-size: 2rem;
+  color: #333;
+}
+
+.posts-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+}
+
+.post-card {
+  background: url('assets/blog-bg.jpg') center/cover no-repeat;
+  background-blend-mode: overlay;
+  background-color: rgba(255,255,255,0.8);
+  border-radius: 15px;
+  padding: 20px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.post-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+.meta {
+  color: #777;
+  font-size: 0.9em;
+  margin: 5px 0;
+}
+
+.read-btn {
+  display: inline-block;
+  margin-top: 10px;
+  background: #007bff;
+  color: #fff;
+  padding: 8px 14px;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: background 0.3s;
+}
+
+.read-btn:hover {
+  background: #0056b3;
+}
+
+/* ===== Footer ===== */
+footer {
+  background: #222;
+  color: #ccc;
+  text-align: center;
+  padding: 15px;
+}
+
+/* ===== Admin Panel ===== */
+.admin-bg {
+  background: url('assets/admin-bg.jpg') center/cover no-repeat fixed;
+  padding: 50px;
+}
+
+.admin-panel {
+  background: rgba(255,255,255,0.9);
+  border-radius: 15px;
+  padding: 20px;
+  max-width: 900px;
+  margin: auto;
+}
+
+.admin-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+.admin-table th, .admin-table td {
+  padding: 10px;
+  border: 1px solid #ddd;
+}
+
+.admin-table th {
+  background: #007bff;
+  color: #fff;
+}
+
+.action-btn {
+  text-decoration: none;
+  padding: 5px 10px;
+  border-radius: 5px;
+}
+
+.action-btn.edit { background: #28a745; color: #fff; }
+.action-btn.delete { background: #dc3545; color: #fff; }
+.action-btn:hover { opacity: 0.8; }
+
+/* ===== Forms ===== */
+.form-bg {
+  background: url('assets/blog-bg.jpg') center/cover no-repeat;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.glass {
+  background: rgba(255,255,255,0.2);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+}
+
+.form-container {
+  width: 450px;
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 1em;
+}
+
+.submit-btn {
+  background: #007bff;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.submit-btn:hover {
+  background: #0056b3;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 600px) {
+  .hero h1 { font-size: 2rem; }
+  .container { padding: 10px; }
+  .form-container { width: 90%; }
+}
